@@ -1,0 +1,236 @@
+
+body {
+
+  margin: 0;
+
+  font-family: "Segoe UI", sans-serif;
+
+  background: #020817;
+}
+
+.inverter-page {
+
+  min-height: 100vh;
+
+  padding: 30px;
+
+  color: white;
+
+  background:
+    radial-gradient(circle at top,
+      #0b2a5a 0%,
+      #020817 70%);
+}
+
+/* HEADER */
+
+.inverter-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 30px;
+
+  border-radius: 30px;
+
+  background:
+    rgba(255,255,255,0.06);
+
+  border:
+    1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 0 25px rgba(0,255,255,0.15);
+
+  margin-bottom: 40px;
+}
+
+.logo-box {
+
+  width: 220px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+.company-logo {
+
+  width: 170px;
+
+  object-fit: contain;
+}
+
+.title-section {
+
+  text-align: center;
+}
+
+.title-section h3 {
+
+  margin: 0;
+
+  color: #27e7ff;
+
+  letter-spacing: 7px;
+
+  font-size: 26px;
+}
+
+.title-section h1 {
+
+  margin-top: 10px;
+
+  font-size: 60px;
+
+  font-weight: bold;
+}
+
+/* TABLE TITLE */
+
+.table-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 25px;
+}
+
+.table-header h1 {
+
+  color: #27e7ff;
+
+  font-size: 55px;
+
+  margin: 0;
+}
+
+/* ACTIONS */
+
+.table-actions {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+}
+
+.live-badge {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  background: #39d353;
+
+  color: white;
+
+  padding: 14px 22px;
+
+  border-radius: 30px;
+
+  font-size: 20px;
+
+  font-weight: bold;
+}
+
+.download-btn {
+
+  border: none;
+
+  background: #9ffcff;
+
+  color: #083344;
+
+  padding: 16px 26px;
+
+  border-radius: 14px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  cursor: pointer;
+
+  font-size: 18px;
+
+  font-weight: bold;
+}
+
+/* TABLE */
+
+.table-wrapper {
+
+  overflow-x: auto;
+
+  border-radius: 20px;
+
+  background:
+    rgba(255,255,255,0.05);
+
+  border:
+    1px solid rgba(255,255,255,0.08);
+}
+
+table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+  min-width: 1800px;
+}
+
+thead {
+
+  background:
+    linear-gradient(
+      90deg,
+      #9ffcff,
+      #b8fff7
+    );
+}
+
+thead th {
+
+  color: #083344;
+
+  padding: 18px;
+
+  font-size: 18px;
+
+  text-align: center;
+}
+
+tbody td {
+
+  padding: 18px;
+
+  text-align: center;
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.08);
+
+  font-size: 17px;
+
+  color: white;
+}
+
+tbody tr:hover {
+
+  background:
+    rgba(255,255,255,0.08);
+}

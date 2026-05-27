@@ -1,0 +1,234 @@
+/* src/pages/Dashboard.css */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #020817;
+}
+
+/* PAGE */
+
+.dashboard-page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 20px 24px;
+  color: white;
+  background: radial-gradient(circle at top, #0b2a5a 0%, #020817 70%);
+  overflow: hidden;
+}
+
+/* HEADER */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.12);
+  flex-shrink: 0;
+  margin-bottom: 20px;
+}
+
+/* LOGOS */
+
+.logo-box {
+  width: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.company-logo {
+  width: 120px;
+  height: 60px;
+  object-fit: contain;
+}
+
+/* TITLE */
+
+.title-section {
+  text-align: center;
+  flex: 1;
+}
+
+.title-section h3 {
+  margin: 0;
+  color: #27e7ff;
+  letter-spacing: 6px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.title-section h1 {
+  margin-top: 4px;
+  margin-bottom: 0;
+  font-size: 36px;
+  font-weight: bold;
+  color: white;
+  text-shadow: 0px 0px 16px rgba(255, 255, 255, 0.3);
+}
+
+/* BUTTON SECTION */
+
+.menu-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: nowrap;
+  position: relative;
+}
+
+/* BUTTONS */
+
+.menu-btn {
+  width: 150px;
+  height: 56px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid #32e6ff;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.25s;
+  box-shadow: 0 0 14px rgba(50, 230, 255, 0.18);
+}
+
+.menu-btn:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(90deg, #1fd1f9, #00bcd4);
+  color: black;
+  box-shadow: 0 0 26px rgba(50, 230, 255, 0.5);
+}
+
+/* ACTIVE BUTTON */
+
+.active-btn {
+  background: linear-gradient(90deg, #27e7ff, #00bcd4);
+  color: black;
+}
+
+/* SMB WRAPPER */
+
+.smb-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+/* SMB DROPDOWN — opens downward */
+
+.smb-dropdown {
+  position: absolute;
+  top: 105%;
+  bottom: auto;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #031224;
+  border: 1px solid #38f5ff;
+  border-radius: 12px;
+  overflow: hidden;
+  z-index: 100;
+  min-width: 150px;
+  box-shadow: 0 6px 24px rgba(0, 255, 255, 0.2);
+}
+
+.smb-dropdown-item {
+  padding: 10px 20px;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  border-bottom: 1px solid rgba(56, 245, 255, 0.15);
+  transition: background 0.2s;
+}
+
+.smb-dropdown-item:last-child {
+  border-bottom: none;
+}
+
+.smb-dropdown-item:hover {
+  background: #0a2540;
+}
+
+/* RESPONSIVE — Tablet */
+
+@media (max-width: 768px) {
+
+  .dashboard-page {
+    height: auto;
+    min-height: 100vh;
+    overflow: auto;
+    padding: 16px;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    padding: 14px;
+    margin-bottom: 16px;
+  }
+
+  .logo-box {
+    width: 100%;
+  }
+
+  .company-logo {
+    width: 90px;
+    height: 45px;
+  }
+
+  .title-section h1 {
+    font-size: 26px;
+  }
+
+  .title-section h3 {
+    font-size: 12px;
+  }
+
+  .menu-section {
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .menu-btn {
+    width: 130px;
+    height: 50px;
+    font-size: 16px;
+  }
+}
+
+/* RESPONSIVE — Mobile */
+
+@media (max-width: 480px) {
+
+  .dashboard-page {
+    padding: 12px;
+  }
+
+  .menu-btn {
+    width: 110px;
+    height: 46px;
+    font-size: 14px;
+    border-radius: 12px;
+  }
+
+  .title-section h1 {
+    font-size: 20px;
+  }
+}
